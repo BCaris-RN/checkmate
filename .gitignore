@@ -53,3 +53,9 @@ app.*.map.json
 *.jks
 *.keystore
 .codedrop/
+
+# Local secrets and settings
+.env
+.env.*
+!.env.example
+**/.claude/settings.local.json
